@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Web-developing</h2>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Guna Shekar Reddy</span></h1>
+            <p>Web Developer Intern building responsive sites.</p>
+            <button onclick="scrollToSection('contact')">Get In Touch</button>
+        </div>
+    </section>
+
+    <section id="about" class="about section">
+        <h1>About Me</h1>
+        <p>My name is C.Guna Shekar Reddy , present i am doning my b/e Computer Science and Engennering in the Dhanalakshmi College of Engineering and i am 
+              Passionate about front-end development. Currently interning in Chennai, focusing on HTML, CSS, and JS.</p>
+    </section>
+
+    <section id="skills" class="skills section">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section">
+        <h2>Contact</h2>
+        <form id="contactForm">
+            <div>
+                <input type="text" id="name" placeholder="Your Name" required>
+                <span class="error" id="nameError"></span>
+            </div>
+            <div>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <span class="error" id="emailError"></span>
+            </div>
+            <div>
+                <textarea id="message" placeholder="Message" required></textarea>
+                <span class="error" id="messageError"></span>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
